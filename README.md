@@ -1,3 +1,6 @@
+Assignment 1 
+Group number 9 
+Group members - Ekasjot Singh , Vineet Kumar , Vipin Gulati
 # Linux Assignment 1 – Template:
 This repo is just a "template" to be used by my students for the `**Linux Lab Assignment1**`.
 
