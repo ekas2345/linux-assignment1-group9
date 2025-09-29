@@ -1,0 +1,8 @@
+1. The Linux kernel is the core of the operating system that manages hardware resources and system processes directly. 
+  The shell is a command-line interface that allows users to interact with the kernel by executing commands.\
+
+2. An absolute path specifies a location starting from the root directory, for example, /home/user/docs.
+  A relative path is from the current directory, such as ../docs which means going up one directory 
+  and then into docs.
+
+3. The core components of Linux include the kernel, the shell , system libraries, and system utilities.
